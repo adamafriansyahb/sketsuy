@@ -2,7 +2,9 @@
   "name": "@sketsuy/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "sketsuy:run": "nx dev sketsuy"
+  },
   "private": true,
   "dependencies": {
     "@tanstack/react-router": "^1.136.8",

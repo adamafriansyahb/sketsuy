@@ -19,7 +19,7 @@
     "customConditions": ["@sketsuy/source"],
     "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"],
+      "@sketsuy/*": ["apps/sketsuy/src/*"]
     }
   }
 }

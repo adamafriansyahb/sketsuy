@@ -3,6 +3,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { tanstackRouter } from '@tanstack/router-plugin/vite'
 import tailwindcss from '@tailwindcss/vite';
+import { nxViteTsPaths } from '@nx/vite/plugins/nx-tsconfig-paths.plugin';
 
 export default defineConfig(() => ({
   root: __dirname,
@@ -22,6 +23,7 @@ export default defineConfig(() => ({
     }),
     react(),
     tailwindcss(),
+    nxViteTsPaths()
   ],
   // Uncomment this if you are using workers.
   // worker: {
