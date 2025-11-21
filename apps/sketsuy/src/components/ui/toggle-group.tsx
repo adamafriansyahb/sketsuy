@@ -37,8 +37,6 @@ const ToggleGroupItem = React.forwardRef<
 >(({ className, children, variant, size, ...props }, ref) => {
   const context = React.useContext(ToggleGroupContext);
 
-  console.log(typeof cn);
-
   return (
     <ToggleGroupPrimitive.Item
       ref={ref}
